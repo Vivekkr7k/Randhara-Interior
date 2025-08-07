@@ -15,7 +15,7 @@ const Footer = () => {
             <div className="flex items-center mb-6">
               <div className="bg-gray-200 border-2 border-dashed rounded-xl w-16 h-16" />
               <div className="ml-3">
-                <h1 className="text-2xl font-bold font-serif"><span className="text-gold-500">Randhara</span></h1>
+                <h1 className="text-2xl font-bold font-serif"><span className="text-gold-500">Sakura</span></h1>
                 <p className="text-xs text-gray-400">Interior Design Studio</p>
               </div>
             </div>
@@ -73,11 +73,11 @@ const Footer = () => {
               </li>
               <li className="flex items-center">
                 <FaPhone className="text-gold-500 mr-3" />
-                <span className="text-gray-400">+91 98765 43210</span>
+                <span className="text-gray-400">+91 98765 00000</span>
               </li>
               <li className="flex items-center">
                 <FaEnvelope className="text-gold-500 mr-3" />
-                <span className="text-gray-400">info@randharainteriors.com</span>
+                <span className="text-gray-400">info@sakurainteriors.com</span>
               </li>
             </ul>
           </div>
@@ -85,7 +85,7 @@ const Footer = () => {
         
         <div className="pt-10 border-t border-gray-800 text-center">
           <p className="text-gray-400">
-            &copy; {new Date().getFullYear()} Randhara
+            &copy; {new Date().getFullYear()} Sakura
        Interior Design Studio. All rights reserved.
           </p>
           <p className="text-gray-500 text-sm mt-2">

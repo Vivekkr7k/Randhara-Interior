@@ -38,7 +38,7 @@ const Navbar = () => {
               </div>
               <div className="flex items-center">
                 <FaEnvelope className="text-gold-500 mr-2" size={14} />
-                <span>info@randharainteriors.com</span>
+                <span>info@sakurainteriors.com</span>
               </div>
             </div>
             <div className="hidden md:flex items-center space-x-4">
@@ -65,7 +65,7 @@ const Navbar = () => {
                 <div className="absolute inset-0 bg-gray-200 border-2 border-dashed rounded-xl" />
                 <img 
                   src={logo} 
-                  alt="Randhara Logo"
+                  alt="Sakura Logo"
                   className="relative w-full h-full object-contain rounded-xl"
                   onError={(e) => {
                     e.target.style.display = 'none';
@@ -73,7 +73,7 @@ const Navbar = () => {
                 />
               </div>
               <div className="ml-3">
-                <h1 className="text-2xl font-bold font-serif">Randhara</h1>
+                <h1 className="text-2xl font-bold font-serif">Sakura</h1>
                 <p className="text-xs text-gray-500">Interior Design Studio</p>
               </div>
             </div>

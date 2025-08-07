@@ -39,7 +39,7 @@ const WhyChooseUs = () => {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
           <div>
             <h2 className="text-3xl md:text-4xl font-serif font-bold mb-6">
-              Why Choose <span className="text-gold-500">The Randhara?</span>
+              Why Choose <span className="text-gold-500">The Sakura?</span>
             </h2>
             <p className="text-gray-600 mb-8">
               We transform spaces into beautiful, functional environments that reflect your personality and lifestyle. 
